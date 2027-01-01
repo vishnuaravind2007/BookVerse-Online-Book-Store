@@ -491,3 +491,28 @@ The project provides hands-on experience in frontend development, backend archit
 **BookVerse – Discover. Explore. Read.**
 
 Developed as a Full Stack Development Internship Project.
+
+---
+
+## 🌐 Live Deployment
+
+**Live Website:** [BookVerse – Online Book Store](https://bookverse-online-book-store.netlify.app/)
+
+**Hosting Platform:** Netlify
+
+### Online Demo Mode
+
+- Book browsing and search
+- Category filtering
+- Book details
+- Shopping cart management
+- Quantity and total price calculation
+
+The online demo uses static JSON data.
+Order placement and database-backed order history
+require the local Spring Boot backend and MySQL database.
+
+### Local Full Stack Mode
+
+Supports REST APIs, order placement, order history
+and persistent MySQL database storage.
