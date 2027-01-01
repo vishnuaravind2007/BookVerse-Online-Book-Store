@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "category": "Self Help",
+        "price": 399.00,
+        "image": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+        "description": "A guide to building good habits."
+    },
+    {
+        "id": 2,
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "category": "Fiction",
+        "price": 299.00,
+        "image": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
+        "description": "A journey of a young shepherd."
+    },
+    {
+        "id": 3,
+        "title": "Harry Potter",
+        "author": "J.K. Rowling",
+        "category": "Fantasy",
+        "price": 599.00,
+        "image": "https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg",
+        "description": "A magical adventure of a young wizard."
+    },
+    {
+        "id": 4,
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "category": "Technology",
+        "price": 699.00,
+        "image": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",
+        "description": "Principles of writing clean software."
+    },
+    {
+        "id": 5,
+        "title": "The Psychology of Money",
+        "author": "Morgan Housel",
+        "category": "Self Help",
+        "price": 449.00,
+        "image": "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg",
+        "description": "Understanding money and financial behaviour."
+    },
+    {
+        "id": 6,
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "category": "Fantasy",
+        "price": 499.00,
+        "image": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+        "description": "A fantasy adventure with Bilbo Baggins."
+    },
+    {
+        "id": 7,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "category": "Fiction",
+        "price": 249.00,
+        "image": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+        "description": "A classic novel about wealth and dreams."
+    },
+    {
+        "id": 8,
+        "title": "The Pragmatic Programmer",
+        "author": "David Thomas",
+        "category": "Technology",
+        "price": 799.00,
+        "image": "https://covers.openlibrary.org/b/isbn/9780135957059-L.jpg",
+        "description": "A guide to software development."
+    }
+]
